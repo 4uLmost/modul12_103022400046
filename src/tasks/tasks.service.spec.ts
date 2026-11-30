@@ -22,9 +22,22 @@ describe('TasksService', () => {
   // TODO tes NotFound (Bagian B): lengkapi tes ini berdasarkan kerangka TP-2 dan jawaban TP Anda,
   // sehingga tes ini memverifikasi findOne melempar NotFoundException saat task tidak ditemukan.
   it('findOne melempar NotFoundException jika task tidak ditemukan', async () => {
+    prismaMock.task.findUnique.mockResolveValue(PrismaService)
+    await expect
   });
 
   // TODO tes AAA (Bagian B): tambahkan di sini dua tes dengan pola Arrange, Act, Assert
   // (findOne mengembalikan task jika ditemukan, dan remove memanggil delete untuk id yang ada)
   // sesuai instruksi Jurnal Bagian B.
+  it('mengembalikan task jika ditemukan', async () => {
+    // TODO: Arrange
+    // TODO: Act
+    // TODO: Assert
+  });
+
+  it('remove memanggil delete untuk id yang ada', async () => {
+    // TODO: Arrange
+    // TODO: Act
+    // TODO: Assert
+  });
 });
